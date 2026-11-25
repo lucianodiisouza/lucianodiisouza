@@ -20,7 +20,7 @@ A curated selection — the same apps & tools featured at [my apps catalog](http
 | ⭐&nbsp;32 | [**PrimeClip**](https://github.com/lucianodiisouza/PrimeClip) | AI vertical clips from long-form video, on your own computer |
 | ⭐&nbsp;30 | [**Notchy**](https://github.com/lucianodiisouza/notchy-desktop-macos) | A teleprompter that lives in your Mac's notch and follows your voice |
 | ⭐&nbsp;22 | [**Camera Man**](https://github.com/lucianodiisouza/camera-man-macos) | A floating camera for your Mac, for recordings, classes and calls |
-| ⭐&nbsp;17 | [**LifeBoard**](https://github.com/lucianodiisouza/lifeboard) | A modular personal dashboard that runs on your own server |
+| ⭐&nbsp;18 | [**LifeBoard**](https://github.com/lucianodiisouza/lifeboard) | A modular personal dashboard that runs on your own server |
 | — | [**PrimoDock**](https://dock.oprimo.dev) | A Dock with workspaces, widgets and themes for Mac and Windows 11 |
 | — | [**PrimoEngine**](https://engine.oprimo.dev) | Living wallpapers for your Mac and PC that pause when nobody is looking |
 | — | [**PrimoRec**](https://rec.oprimo.dev) | Shoot landscape, post vertical: an iPhone camera for creators |
