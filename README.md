@@ -13,7 +13,7 @@ A curated selection — the same apps & tools featured at [my apps catalog](http
 <!-- FEATURED:START (auto-generated from my-apps/projects.js — do not edit by hand) -->
 | Stars | Project | Description |
 | --- | --- | --- |
-| ⭐&nbsp;158 | [**Flecha**](https://github.com/lucianodiisouza/flecha-browser) | The open-source browser for developers, with a vertical sidebar and a command bar |
+| ⭐&nbsp;160 | [**Flecha**](https://github.com/lucianodiisouza/flecha-browser) | The open-source browser for developers, with a vertical sidebar and a command bar |
 | ⭐&nbsp;122 | [**Recta**](https://github.com/lucianodiisouza/recta-selfhosted-backend) | Personal and household finances in one place, on web, iOS and Android |
 | ⭐&nbsp;97 | [**PrimoAcademy**](https://github.com/lucianodiisouza/aprenda-community) | Free, open source programming roadmaps in Portuguese |
 | ⭐&nbsp;40 | [**Voulum**](https://github.com/lucianodiisouza/voulum) | Per-app volume, output and EQ for macOS, from your menu bar |
